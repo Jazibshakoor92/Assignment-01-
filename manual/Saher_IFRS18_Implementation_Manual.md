@@ -1,14 +1,11 @@
----
-title: "IFRS 18 Implementation Manual"
-subtitle: "Saher Distributors Limited – Finance Team"
-date: "15 December 2026"
----
-
 # IFRS 18 Implementation Manual: Saher Distributors Limited
 
 **For:** Financial Reporting, Management Accounts, Treasury, Tax, IT/ERP and Investor Relations
+
 **Version:** 1.0, 15 December 2026
+
 **Companion files:** `Saher_IFRS18_Template.xlsx` (Excel template) and the CFO paper *IFRS 18 and Saher Distributors Limited* (15 December 2026). Figures and judgements in this manual agree with that paper.
+
 **Amounts:** Rs million. FY2026 (year ended 30 June 2026) is used as the worked example. The live comparative will be FY2027.
 
 ## How to use this manual

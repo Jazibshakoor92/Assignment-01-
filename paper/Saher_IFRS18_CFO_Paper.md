@@ -1,14 +1,11 @@
----
-title: "IFRS 18 and Saher Distributors Limited"
-subtitle: "Briefing paper for the Chief Financial Officer"
-date: "15 December 2026"
----
-
 # IFRS 18 and Saher Distributors Limited: briefing paper for the CFO
 
 **To:** Chief Financial Officer, Saher Distributors Limited
+
 **From:** Financial Reporting
+
 **Date:** 15 December 2026
+
 **Status:** For decision. All amounts are Rs million. Saher's FY2026 results (year ended 30 June 2026) are used as a dry run; the actual comparative will be FY2027.
 
 ## Executive summary

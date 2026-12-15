@@ -123,7 +123,7 @@ s.addNotes("SECP notified IFRS 18 on 12 December 2025, replacing IAS 1 for annua
 // 6 Timeline
 s = pres.addSlide({ masterName: "CONTENT" });
 title(s, "For a 30 June year-end, the comparative year has already started", "First IFRS 18 annual report: year ending 30 June 2028, with FY2027 restated");
-const tl = [["1 Jul 2026", "FY2027 begins: the restated comparative year", "C2"], ["30 Jun 2027", "Last IAS 1 annual report; disclose expected impact", "IAS 8.30–31"], ["1 Jul 2027", "IFRS 18 effective for Saher", "C1; S.R.O."], ["30 Sep 2027", "First IFRS 18 quarter; reconcile restated Q1 FY2027", "C4–C5"], ["30 Jun 2028", "First IFRS 18 annual report; C3 reconciliation", "C3"]];
+const tl = [["1 Jul 2026", "FY2027 begins: the restated comparative year", "C2"], ["30 Jun 2027", "Last IAS 1 annual report; disclose expected impact", "IAS 8.30–31"], ["1 Jul 2027", "IFRS 18 effective for Saher", "C1; S.R.O."], ["30 Sep 2027", "First IFRS 18 quarter; reconcile restated Q1 FY2027", "C4–C5"], ["30 Jun 2028", "First IFRS 18 annual report, with a line-by-line reconciliation from IAS 1", "C3"]];
 s.addShape(pres.shapes.LINE, { x: 0.9, y: 3.35, w: 11.6, h: 0, line: { color: P.green, width: 3 } });
 tl.forEach((t, i) => {
   const x = 0.6 + i * 2.45;
@@ -282,7 +282,7 @@ s.addNotes("The highest combined risk is data: two FY2027 quarters are closed un
 // 16 Next steps
 s = pres.addSlide({ masterName: "CONTENT" });
 title(s, "Next steps: most of the work must be done before June 2027", "Owner and deadline for each step");
-const ns = [["31 Jan 2027", "Training for finance, treasury and IR", "CFO"], ["28 Feb 2027", "Ledger tagged by category and nature; Q1–Q2 FY2027 re-tagged", "Mgmt Accounts / IT"], ["31 Mar 2027", "Lender, auditor and SECP/ICAP points closed", "Treasury / CFO / Co. Sec."], ["31 May 2027", "Q1–Q3 FY2027 restated with the template", "Financial Reporting"], ["30 Jun 2027", "Board approves KPIs; FY2027 report discloses impact", "Board / CFO"], ["30 Sep 2027", "Full FY2027 restated; C3 reconciliation; first IFRS 18 quarter", "Financial Reporting"]];
+const ns = [["31 Jan 2027", "Training for finance, treasury and IR", "CFO"], ["28 Feb 2027", "Ledger tagged by category and nature; Q1–Q2 FY2027 re-tagged", "Mgmt Accounts / IT"], ["31 Mar 2027", "Lender, auditor and SECP/ICAP points closed", "Treasury / CFO / Co. Sec."], ["31 May 2027", "Q1–Q3 FY2027 restated with the template", "Financial Reporting"], ["30 Jun 2027", "Board approves KPIs; FY2027 report discloses impact", "Board / CFO"], ["30 Sep 2027", "Full FY2027 restated and reconciled; first IFRS 18 quarter", "Financial Reporting"]];
 ns.forEach((n, i) => {
   const x = 0.6 + (i % 3) * 4.1, y = 1.85 + Math.floor(i / 3) * 2.3;
   s.addShape(pres.shapes.ROUNDED_RECTANGLE, { x, y, w: 3.9, h: 2.1, fill: { color: P.pale }, line: { color: P.pale }, rectRadius: 0.08 });
