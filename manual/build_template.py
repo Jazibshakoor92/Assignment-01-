@@ -43,12 +43,20 @@ rows = [
     ("Step 3", "Review Restated_PL, C3_Reconciliation, Note83, MPM_Note, CashFlow and Covenant."),
     ("Step 4", "Checks must all show OK before figures are used. Any 'CHECK' needs investigating."),
     ("Sources", "IFRS 18 paras 47, 52–53, 59–61, 69–71, 82–83, 117–123, C3; IAS 7 paras 18(b), 33A, 34A. See the manual's reference list."),
+    ("Quarterly use", "Load the quarter's (or year-to-date) components instead of annual figures; run the current and the restated comparative periods in separate copies (manual section 5)."),
     ("Assumptions", "Tax rate 29%, working capital outflow 355, income tax paid 410 and the functional split of depreciation and employee benefits are illustrative, not Saher data."),
 ]
 for i, (a, b) in enumerate(rows, 4):
     ws.cell(row=i, column=1, value=a).font = BOLD
     ws.cell(row=i, column=2, value=b).alignment = Alignment(wrap_text=True)
-ws.column_dimensions["A"].width = 18; ws.column_dimensions["B"].width = 110
+r0 = 4 + len(rows) + 1
+ws.cell(row=r0, column=1, value="Sign-off").font = Font(bold=True, size=12, color="1F4E79")
+for k, lab in enumerate(["Period (e.g. FY2027, Q1 FY2028)", "Prepared by / date", "Reviewed by / date", "All checks OK? (Yes/No)", "Category changes since last period (explain)"]):
+    ws.cell(row=r0 + 1 + k, column=1, value=lab).alignment = Alignment(wrap_text=True)
+    c = ws.cell(row=r0 + 1 + k, column=2); c.fill = INP; c.font = BLUE; c.border = BOX
+ws.cell(row=r0 + 1, column=2, value="FY2026 dry run")
+ws.cell(row=r0 + 4, column=2, value='=IF(COUNTIF(Checks!C5:C12,"OK")=8,"Yes","No")').font = BOLD
+ws.column_dimensions["A"].width = 30; ws.column_dimensions["B"].width = 110
 
 # ---------- Inputs ----------
 ws = wb.create_sheet("Inputs")

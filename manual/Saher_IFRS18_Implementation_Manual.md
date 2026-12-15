@@ -21,6 +21,7 @@ This manual tells the team what to do, who does it, and by when, to move Saher f
 |---|---|
 | CFO (sponsor) | Approves policies, MPMs and the covenant approach; reports to the Audit Committee |
 | Financial Reporting Manager (project lead) | Owns this manual, the template, the restatement and the disclosures |
+| Financial Reporting Analyst | Runs the template each period and prepares the reconciliations |
 | Management Accounts | Tags the ledger by category and nature; prepares the function splits |
 | Treasury | Covenant analysis and lender engagement; cash flow classification |
 | Tax | Tax effects of MPM reconciling items |
@@ -72,6 +73,22 @@ This manual tells the team what to do, who does it, and by when, to move Saher f
 | 4 Report | Analyst briefing on the new presentation | IR | – | before Q1 FY2028 release |
 | 4 Report | Q1 FY2028 interim under IFRS 18 | FR Manager | 1 Oct 2027 | per reporting calendar |
 | 4 Report | FY2028 annual report under IFRS 18 | FR Manager | 1 Jul 2028 | per reporting calendar |
+
+### 1.4 Controls, evidence and sign-off
+
+Every step of the restatement must leave an audit trail. The external auditor will test the restated comparatives and the MPM note in the same way as any other figure in the financial statements.
+
+| Step | Input | Output (evidence) | Prepared by | Reviewed by | Filed in |
+|---|---|---|---|---|---|
+| Classification policy | IFRS 18 text; this manual section 2 | Signed policy paper with a reason and paragraph for each judgement | FR Manager | CFO; auditor | IFRS 18 / Policy |
+| GL tagging | Chart of accounts | Account list with category and nature attributes; exception report of untagged accounts (must be nil) | Mgmt Accounts | FR Manager | IFRS 18 / Ledger |
+| Restatement | Trial balance by account | Completed template (all checks OK), saved per period as `Saher_IFRS18_<period>.xlsx` | FR Analyst | FR Manager | IFRS 18 / Restatement |
+| Para 83 note | Ledger nature tags by cost centre | Note83 sheet agreed to payroll, fixed asset and inventory registers | Mgmt Accounts | FR Manager | IFRS 18 / Notes |
+| MPM note | Public communications inventory; tax computation | MPM inventory list, MPM_Note sheet, Tax sign-off on rate and method | IR; Tax | CFO | IFRS 18 / MPM |
+| Cash flow | Cash book; interest and dividend schedules | CashFlow sheet agreed to bank and loan statements | Treasury | FR Manager | IFRS 18 / Cash flow |
+| Covenant | Loan agreement; restated figures | Covenant sheet plus written lender confirmation of the definition | Treasury | CFO | IFRS 18 / Treasury |
+
+**Review rule:** review takes place within five working days of preparation. A reviewer signs the ReadMe sign-off block only when every check on the Checks sheet shows OK, every input traces to the ledger, and any change to a category since the last period is explained in writing. A change to a category is a change of policy and needs CFO approval.
 
 ## 2. Mapping each line item to its new category
 
@@ -283,6 +300,16 @@ Saher publishes quarterly condensed statements under IAS 34.
 | Q3 FY2028 (to 31 Mar 2028) | As Q2, for the quarter and nine months. | C5 |
 | From FY2029 | Condensed statements carry the headings and subtotals of the latest annual statements (IAS 34 para 10) and the MPM note (para 16A(m)). No reconciliation needed. | IAS 34 paras 10, 16A(m) |
 
+**Why the first year is different.** IAS 34 para 10 normally requires condensed statements to include the headings and subtotals of the *most recent annual* statements. In FY2028 those are still IAS 1 statements. IFRS 18 para C4 therefore overrides para 10 for the first year: Saher must present the IFRS 18 headings and subtotals it *expects* to use at 30 June 2028. The same logic applies to the condensed statement of cash flows. From Q1 FY2028 it starts from operating profit, and interest and dividends sit in their new sections, because the amended IAS 7 applies from 1 July 2027 (IFRS 18 para C1).
+
+**Worked procedure for a quarter (Q1 FY2028 example):**
+
+1. Run the template twice: once with Q1 FY2028 components and once with restated Q1 FY2027 components. Save each as a separate file.
+2. For Q2 and Q3, also run the year-to-date figures (six and nine months) for both years, because C5 requires reconciliation of the comparative year-to-date period as well as the comparative quarter.
+3. Take the C3_Reconciliation sheet of each comparative run as the interim reconciliation table (C5).
+4. Take the MPM_Note sheet of the current and comparative runs for the interim MPM disclosure (IAS 34 para 16A(m)).
+5. Review the narrative of the quarterly report and the results presentation for any subtotal not in the MPM note.
+
 **Quarterly to-do list:**
 
 - Restate all three FY2027 quarters by 31 May 2027, so comparatives are ready for FY2028.
@@ -359,8 +386,11 @@ Saher publishes quarterly condensed statements under IAS 34.
 1. Save a copy of the file.
 2. Replace the amounts in Inputs with the FY2027 ledger components, adding rows in the spare lines if needed.
 3. Update the other inputs (D&A, cash items, tax rate).
-4. Confirm that every check shows OK.
-5. Copy the outputs into the disclosure drafts.
+4. Fill in the period, preparer and reviewer block on the ReadMe sheet.
+5. Confirm that every check shows OK.
+6. Copy the outputs into the disclosure drafts.
+
+For a quarter, load the quarter's or year-to-date components instead of the annual ones (section 5).
 
 With the FY2026 data loaded, all eight checks show OK. The template then reproduces the CFO paper's figures exactly: operating profit 1,665, profit before financing and income taxes 1,920, EBITDA 1,965 against 2,145, cover 4.79x against 5.23x, and operating cash flow 1,170 against 950.
 

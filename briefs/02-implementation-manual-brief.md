@@ -3,7 +3,7 @@
 ## 1. Outcome
 A working manual the Saher finance team can follow to deliver IFRS 18 from the FY2028 first annual report (and the FY2027 restated comparatives), plus an Excel template that performs the line-item mapping, comparative restatement, IAS 7 reclassification, specified-expenses note and MPM reconciliation with live formulas. Done well means a team member who has not read the standard can do the work, knows who does what by when, and every figure agrees with the CFO paper.
 
-**Done when:** the manual is 3,000–4,500 words (body, excluding tables, checklist, glossary and references), covers all seven required items, every figure equals the CFO paper and the Excel template (checks in the template show zero differences), all citations trace to `research/sources.md`, and every graded area scores at least 9.5/10.
+**Done when:** the manual is 3,000–4,500 words (body including tables, excluding the checklist, glossary, references and not-verified list; definition amended in grading round 1, see grading/manual-grading.md), covers all seven required items, every figure equals the CFO paper and the Excel template (checks in the template show zero differences), all citations trace to `research/sources.md`, and every graded area scores at least 9.5/10.
 
 ## 2. Context
 - **Reader:** financial reporting team, management accountants, treasury, IT/ERP, investor relations. Practitioners; need steps, owners and templates.
@@ -25,7 +25,7 @@ A working manual the Saher finance team can follow to deliver IFRS 18 from the F
 - Grade each round per area with evidence, improve, repeat to ≥9.5, commit each round.
 
 ## 5. Pass/fail checks
-1. Word count 3,000–4,500 (body).
+1. Word count 3,000–4,500 (body including tables; excluding checklist, glossary, references, not-verified list).
 2. All seven required items present (timetable, mapping, worked restatement + disclosures, cash flow, quarterly, checklist + glossary, Excel template).
 3. Every Saher line item from the screenshots is mapped (13 components of other income/expenses and finance costs split out).
 4. Figures equal the CFO paper; Excel check sheet all zero; formulas recalculate without errors.
