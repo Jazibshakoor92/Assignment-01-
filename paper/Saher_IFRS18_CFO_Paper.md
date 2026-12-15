@@ -13,17 +13,17 @@ date: "15 December 2026"
 
 ## Executive summary
 
-IFRS 18 replaces IAS 1. In Pakistan it applies to annual periods beginning on or after 1 January 2027 under SECP S.R.O. 2444(I)/2025. For Saher's 30 June year-end, the first IFRS 18 financial statements are for the year ending **30 June 2028**, with **FY2027 restated as the comparative**. That comparative year began on 1 July 2026, so the data has to be captured on the new basis already.
+IFRS 18 replaces IAS 1 and, in Pakistan, applies to annual periods beginning on or after 1 January 2027 (SECP S.R.O. 2444(I)/2025). For Saher, the first IFRS 18 accounts are for the year ending **30 June 2028**, with **FY2027 restated**. FY2027 began on 1 July 2026, so data capture is already due.
 
-Re-presenting FY2026 under IFRS 18 gives these results:
+Re-presenting FY2026:
 
-- **Profit before tax (1,510), profit for the year (1,060), EPS and total cash do not change.**
-- **Operating profit falls from 1,845 to 1,665 (−10%),** because Rs 180 million of bank, T-bill and dividend income moves to the new investing category.
-- **EBITDA falls from 2,145 to 1,965** on the IFRS 18 subtotal that needs no MPM disclosure. Covenant cover falls from **5.23x to 4.79x** against a 4.0x minimum, and headroom shrinks from 505 to 325.
-- **Operating cash flow rises by 220 (+23%),** because interest paid moves to financing and interest and dividends received move to investing.
-- "Adjusted profit after tax" (1,039 at an assumed 29% tax rate) becomes an **audited management-defined performance measure (MPM)**.
+- **Profit before tax (1,510), profit (1,060), EPS and cash do not change.**
+- **Operating profit falls from 1,845 to 1,665 (−10%)**, because 180 of bank, T-bill and dividend income moves to the investing category.
+- **EBITDA falls from 2,145 to 1,965**, so covenant cover drops **from 5.23x to 4.79x** (minimum 4.0x).
+- **Operating cash flow rises by 220 (+23%)**, as interest paid moves to financing.
+- "Adjusted profit after tax" (1,039) becomes an **audited management-defined performance measure (MPM)**.
 
-The figures themselves are not the risk. Contracts and communication are. **Four decisions are needed by March 2027:** settle the covenant definition with the lender, choose the public KPI set, approve the classification judgements with the auditor, and fund the ledger changes (section 7).
+The risk lies in contracts and communication, not in the numbers. **Four decisions are needed by March 2027:** the covenant definition, the public KPI set, the classification judgements, and funding for ledger changes (section 7).
 
 ## 1. Why IFRS 18 replaces IAS 1, and when it is effective
 
@@ -36,10 +36,10 @@ The IASB issued IFRS 18 on 9 April 2024 to replace IAS 1, calling it the most si
 IFRS 18 responds with three changes:
 
 - defined categories and subtotals in profit or loss (IFRS 18 paras 47, 69);
-- an audited note on MPMs (paras 117–125);
+- a note on MPMs that is subject to audit (paras 117–125; IFRS Foundation, 2024a);
 - principles for aggregating and disaggregating information (paras 41–43).
 
-Much of IAS 1 is carried forward unchanged. This includes going concern and accrual accounting, which move into IAS 8, now retitled *Basis of Preparation of Financial Statements* (IAS 8, title; EY, 2026, p. 4).
+Many IAS 1 requirements carry over into IFRS 18 unchanged. Some move into IAS 8, which is retitled *Basis of Preparation of Financial Statements* (KPMG, 2024, p. 4; EY, 2026, p. 4).
 
 IFRS 18 applies to annual reporting periods beginning on or after **1 January 2027**. Earlier application is permitted, provided it is disclosed. The standard applies **retrospectively**, so comparatives are restated (IFRS 18 paras C1–C2).
 
@@ -242,7 +242,7 @@ Saher could keep reporting 2,145 as "EBITDA". Because that figure includes inves
 
 ### 6.4 Investor briefings
 
-Analysts will see operating profit 10% lower (1,665 against 1,845) and operating cash flow 23% higher (1,170 against 950), even though profit and cash are unchanged. Without explanation this may be read as weaker trading and stronger cash generation. Saher should do three things:
+Analysts will see operating profit 10% lower (1,665 against 1,845; operating margin 9.3% against 10.3%) and operating cash flow 23% higher (1,170 against 950), even though profit and cash are unchanged. Without explanation this may be read as weaker trading and stronger cash generation. Saher should do three things:
 
 - quantify the change in the FY2027 annual report (IAS 8 paras 30–31);
 - hold an analyst briefing before the first IFRS 18 quarter;
@@ -291,7 +291,7 @@ All web sources accessed 15 December 2026.
 - BDO Australia (2024a) "IFRS 18: Disclosures about management-defined performance measures in notes to the financial statements" (para B141). https://www.bdo.com.au/en-au/blogs/corporate-reporting/ifrs-18-disclosures-about-management-defined-performance-measures-in-notes-to-financial-statements
 - BDO Australia (2024b) "New rules for aggregation, disaggregation and labelling under IFRS 18". https://www.bdo.com.au/en-au/blogs/corporate-reporting/new-rules-for-aggregation-disaggregation-and-labelling-under-ifrs-18
 - EY (2026) *Applying IFRS: A closer look at IFRS 18*, updated April 2026, p. 4. https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf
-- KPMG (2024) *IFRS 18 First Impressions*, June 2024, p. 33 (paras B65–B66). https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2024/06/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf
+- KPMG (2024) *IFRS 18 First Impressions*, June 2024, p. 4 (IAS 1 requirements carried over) and p. 33 (paras B65–B66). https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2024/06/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf
 - KPMG Pakistan (2026) *Accounting and Sustainability Reporting Newsletter Q4 2025*, p. 12. https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf
 
 ## Items not verified
