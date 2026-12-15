@@ -39,7 +39,7 @@ IFRS 18 responds with three changes:
 - a note on MPMs that is subject to audit (paras 117–125; IFRS Foundation, 2024a);
 - principles for aggregating and disaggregating information (paras 41–43).
 
-Many IAS 1 requirements carry over into IFRS 18 unchanged. Some move into IAS 8, which is retitled *Basis of Preparation of Financial Statements* (KPMG, 2024, p. 4; EY, 2026, p. 4).
+Many IAS 1 requirements carry over into IFRS 18 unchanged. Some move into IAS 8, which is retitled *Basis of Preparation of Financial Statements* (KPMG, 2024, p. 4; EY, 2026, pp. 3, 5).
 
 IFRS 18 applies to annual reporting periods beginning on or after **1 January 2027**. Earlier application is permitted, provided it is disclosed. The standard applies **retrospectively**, so comparatives are restated (IFRS 18 paras C1–C2).
 
@@ -290,7 +290,7 @@ All web sources accessed 15 December 2026.
 
 - BDO Australia (2024a) "IFRS 18: Disclosures about management-defined performance measures in notes to the financial statements" (para B141). https://www.bdo.com.au/en-au/blogs/corporate-reporting/ifrs-18-disclosures-about-management-defined-performance-measures-in-notes-to-financial-statements
 - BDO Australia (2024b) "New rules for aggregation, disaggregation and labelling under IFRS 18". https://www.bdo.com.au/en-au/blogs/corporate-reporting/new-rules-for-aggregation-disaggregation-and-labelling-under-ifrs-18
-- EY (2026) *Applying IFRS: A closer look at IFRS 18*, updated April 2026, p. 4. https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf
+- EY (2026) *Applying IFRS: A closer look at IFRS 18*, updated April 2026, pp. 3–5. https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/ifrs-technical-resources/documents/ey-gl-ifrs-apply-ifrs-18-updated-v2-04-2026.pdf
 - KPMG (2024) *IFRS 18 First Impressions*, June 2024, p. 4 (IAS 1 requirements carried over) and p. 33 (paras B65–B66). https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2024/06/isg-first-impressions-presentation-and-disclosure-ifrs-18.pdf
 - KPMG Pakistan (2026) *Accounting and Sustainability Reporting Newsletter Q4 2025*, p. 12. https://assets.kpmg.com/content/dam/kpmgsites/pk/pdf/2026/01/Pakistan_MESAC_Accounting_Newsletter_Q4_2025.pdf.coredownload.inline.pdf
 
